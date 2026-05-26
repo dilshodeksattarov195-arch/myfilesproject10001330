@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clusterparse",
+        "uuid": 8388310,
+        "checksum": "3xb3pw"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
