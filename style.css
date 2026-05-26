@@ -1,0 +1,8 @@
+body { background: #4e4b28; margin: 0; font-family: sans-serif; }
+.cloud-dashboard { padding: 22px; display: flex; }
+.block-router-0 { color: #8f6f7f; font-size: 15px; margin-bottom: 5px; }
+.block-token-1 { color: #f10500; font-size: 14px; margin-bottom: 5px; }
+.block-helper-2 { color: #3044ad; font-size: 20px; margin-bottom: 5px; }
+.block-sms-3 { color: #6fa6f4; font-size: 14px; margin-bottom: 5px; }
+.block-order-4 { color: #31c0c4; font-size: 18px; margin-bottom: 5px; }
+.block-logger-5 { color: #3bf2b3; font-size: 20px; margin-bottom: 5px; }
